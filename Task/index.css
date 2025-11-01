@@ -1,0 +1,262 @@
+/* Reset & base setup */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 360px;
+  padding: 20px;
+  /* border-radius: 6px; */
+  background: #fff;
+  /* box-shadow: 0 0 8px rgba(0,0,0,0.1); */
+  text-align: center;
+}
+/* 
+h3 {
+  color: #FF6B82;
+  font-weight: 500;
+  font-size: 20px;
+  margin-bottom: 20px;
+} */
+
+/* Main box wrapper */
+.box {
+  width: 341px;
+  height: 363.11px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+/* Common styles for box items */
+.box-1,
+.box-2,
+.box-3 {
+  border: 1px solid #C8C8C8;
+  /* border-radius: 6px; */
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.box-1:hover,
+.box-2:hover,
+.box-3:hover {
+  border-color: #FF6B82;
+  background: #fff5f7;
+}
+
+/* Header inside each box (radio + title + price) */
+.box-1,
+.box-3 {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.box-1 input,
+.box-2 input,
+.box-3 input {
+  accent-color: #FF6B82;
+  margin-right: 8px;
+}
+
+/* Inside the left part (units + offer) */
+.box-1-1,
+.box-2 .box-1-1 {
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.box-1-1{
+    margin-left: -70px;
+}
+
+.box-1-1 span {
+  background-color: #FF6B82;
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 5px;
+  margin-left: 6px;
+}
+
+/* Subtext */
+.box-1-1 p {
+  font-size: 12px;
+  font-weight: 300;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* Price section */
+.box-1 > div:last-child,
+.box-2 > div:first-child > div:last-child,
+.box-3 > div:last-child {
+  text-align: right;
+}
+
+.box-1 > div:last-child p:first-child,
+.box-2 > div:first-child > div:last-child p:first-child {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+}
+
+.box-1 > div:last-child p:last-child,
+.box-2 > div:first-child > div:last-child p:last-child {
+  font-size: 10px;
+  opacity: 0.4;
+  text-decoration: line-through;
+}
+
+.box-2 {
+  gap: 10px;
+}
+
+.box-2 > div:first-child {
+  display: flex;
+  align-items: center;
+  padding-top: 10px;
+  padding-right: 10px;
+  justify-content: space-between;
+}
+
+.box-2 table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+  margin-top: 5px;
+}
+
+.box-2 td {
+  padding: 4px;
+}
+
+.box-2 select {
+    width: 65.88px;
+    height: 25.31px;
+    Top: 264.05px;
+    Left: 125.33px;
+    border-radius: 1.81px;
+    border: 0.9px solid #D9D9D9;
+    font-size: 12px;
+    border: 1px solid #ccc;
+}
+
+button {
+  width: 342px;
+  height: 40px;
+  background: #FF6B82;
+  border: none;
+  color: #fff;
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4e6d;
+}
+
+button p {
+  margin: 0;
+  font-size: 18px;
+}
+.delivery{
+    width: 341px;
+    display: flex;
+    justify-content: space-between;
+    color: #FF6B82;
+    font-weight: 500;
+    height: 17px;
+    Top: 460px;
+    Left: 58px;
+    font-size: 14px;
+}
+
+.box > .box-2,
+.box > .box-21 {
+  margin-bottom: 0px; 
+}
+
+.box > .box-2:last-child {
+  margin-bottom: 0;
+}
+
+.box-21 {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.popular {
+  position: absolute;
+  top: -6px;
+  right: 8px;
+  background-color: #FF6B82;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.box-2 table {
+  display: none;
+}
+.box-2 {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.line-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 341px;
+  margin-bottom: 20px;
+  font-family: "Inter", sans-serif;
+}
+
+.line-text::before,
+.line-text::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #C8C8C8;
+}
+
+.line-text span {
+  color: #FF6B82;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 0 10px;
+  background-color: #fff;
+}
